@@ -1,0 +1,44 @@
+{
+  "title": "prelit_01A_presil",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_01a_presil.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 20,
+  "totalSize": 551839,
+  "files": [
+    "abeja-resized.jpg",
+    "abeja.mp3",
+    "chapulin-resized.jpg",
+    "chapulin.mp3",
+    "ciempies-resized.jpg",
+    "ciempies.mp3",
+    "favicon.ico",
+    "hormiga-resized.jpg",
+    "hormiga-resized1.jpg",
+    "hormiga.mp3",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "luciernaga-resized.jpg",
+    "luciernaga.mp3",
+    "mosquito-resized.jpg",
+    "mosquito.mp3",
+    "portada_presil_1.png",
+    "prelit_01a_presil.jclic",
+    "prelit_01a_presil.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "tucan.mp3"
+  ]
+}
